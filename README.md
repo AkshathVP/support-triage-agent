@@ -17,11 +17,9 @@ Needs Python 3.10+, no packages. Get a key from https://console.groq.com/keys.
     python evaluate.py --prompt v1
     python evaluate.py --prompt v2
 
-## Limitations
+
 
 The service is small and the faults are synthetic. The evidence check confirms that a
 quote exists, not that it proves the diagnosis. Scores can vary between runs.
 
-## Results
 
-Not yet measured. Add your own numbers here after running the evaluation.
